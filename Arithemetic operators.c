@@ -1,8 +1,8 @@
 #include<stdio.h>
 int main(){
 
-printf("Name: YOUR NAME\n");
-printf("USN: YOUR USN\n");
+printf("Name: PRASHANT\n");
+printf("USN: 1JS25CI061\n");
 printf("Program: Simple Arithmetic operation of two numbers\n");
 printf("----------------------------------------\n");
 float a, b, sum,substract,multiply,divide;
